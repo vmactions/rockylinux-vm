@@ -131,7 +131,7 @@ jobs:
     - name: Test in RockyLinux
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":["rsync","scp","nfs","tar"],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","nfs","tar"],"s390x":["rsync","scp","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'sshfs') }}
       id: test
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -289,7 +289,7 @@ jobs:
     - name: Test in RockyLinux
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":["rsync","scp","nfs","tar"],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","nfs","tar"],"s390x":["rsync","scp","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'nfs') }}
       id: test
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -510,7 +510,7 @@ jobs:
     - name: Test in RockyLinux
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":["rsync","scp","nfs","tar"],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","nfs","tar"],"s390x":["rsync","scp","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'scp') }}
       id: test
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -642,7 +642,7 @@ jobs:
     - name: Test in RockyLinux
       if: ${{ contains('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":["rsync","scp","nfs","tar"],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","nfs","tar"],"s390x":["rsync","scp","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[]}', 'tar') }}
       id: test
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         mem: 4096
         debug: true
@@ -709,7 +709,7 @@ jobs:
     - name: Test in RockyLinux
       if: ${{ contains('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":["rsync","scp","nfs","tar"],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","nfs","tar"],"s390x":["rsync","scp","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[]}', '9p') }}
       id: test
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         mem: 4096
         debug: true
@@ -819,7 +819,7 @@ jobs:
     - name: Test in RockyLinux
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":["rsync","scp","nfs","tar"],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","nfs","tar"],"s390x":["rsync","scp","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'rsync') }}
       id: test
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -926,7 +926,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in RockyLinux
       id: test
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         debug: true
         debug-on-error: ${{ vars.DEBUG_ON_ERROR }}
@@ -1008,7 +1008,7 @@ jobs:
         echo "LOOKUP=$lookup" >>"$GITHUB_ENV"
     - name: Test in RockyLinux
       continue-on-error: true
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         debug: true
         dns-server: ${{ env.DNS_SERVER }}
@@ -1100,7 +1100,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in RockyLinux
       id: test
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         arch: ${{ matrix.arch }}
         debug: true
@@ -1148,7 +1148,7 @@ jobs:
     - name: Test in RockyLinux
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":["rsync","scp","nfs","tar"],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","nfs","tar"],"s390x":["rsync","scp","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -1269,7 +1269,7 @@ jobs:
     - name: Test in RockyLinux
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":["rsync","scp","nfs","tar"],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","nfs","tar"],"s390x":["rsync","scp","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         mem: 4096
         debug: true
@@ -1331,7 +1331,7 @@ jobs:
     - name: Test in RockyLinux
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":["rsync","scp","nfs","tar"],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","nfs","tar"],"s390x":["rsync","scp","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         mem: 4096
         debug: true
@@ -1411,7 +1411,7 @@ jobs:
     - name: Test in RockyLinux
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":["rsync","scp","nfs","tar"],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","nfs","tar"],"s390x":["rsync","scp","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         mem: 4096
         debug: true
@@ -1472,7 +1472,7 @@ jobs:
     - name: Test in RockyLinux
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":["rsync","scp","nfs","tar"],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","nfs","tar"],"s390x":["rsync","scp","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         mem: 4096
         debug: true
@@ -1546,7 +1546,7 @@ jobs:
     - name: Test in RockyLinux
       id: testerr
       continue-on-error: true
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         debug: true
         # A command that EXISTS and fails, rather than `false` or a made-up
@@ -1592,7 +1592,7 @@ jobs:
     - name: Test in RockyLinux
       id: testpass
       continue-on-error: true
-      uses: vmactions/rockylinux-vm@d1e9faebb3e7449f83d831585be4b98b8db9868e
+      uses: vmactions/rockylinux-vm@bb8be129be2519de5176569d75bf7ab78656af1d
       with:
         debug: true
         # No `true` and no double quotes: this body runs on every guest, and
