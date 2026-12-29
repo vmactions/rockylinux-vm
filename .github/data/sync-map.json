@@ -1,1 +1,1 @@
-{"x86_64":["rsync","scp","nfs","tar"],"aarch64":["rsync","scp","nfs","tar"],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","nfs","tar"],"s390x":["rsync","scp","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[]}
+{"x86_64":["rsync","scp","nfs","tar"],"aarch64":["rsync","scp","nfs","tar"],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","nfs","tar"],"s390x":["rsync","scp","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}

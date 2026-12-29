@@ -12,6 +12,10 @@
             arch: loongarch64
           - release: "9"
             arch: armv7
+          - release: "9"
+            arch: powerpc
+          - release: "9"
+            arch: alpha
           - release: "10"
             arch: riscv64
           - release: "10"
@@ -24,3 +28,7 @@
             arch: loongarch64
           - release: "10"
             arch: armv7
+          - release: "10"
+            arch: powerpc
+          - release: "10"
+            arch: alpha
